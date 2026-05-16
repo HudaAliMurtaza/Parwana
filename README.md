@@ -4,39 +4,7 @@
 
 ---
 
-## Screenshots
 
-### Login
-![Login](screenshots/login.png)
-
-### Command Center Dashboard
-![Dashboard](screenshots/dashboard.png)
-
-### Refugee Registration
-![Refugee Registration](screenshots/refugee%20registration.png)
-
-### Camp Allocation
-![Camp Allocation](screenshots/camp%20allocation.png)
-
-### NGO Tasking
-![NGO Tasking](screenshots/ngo%20tasking.png)
-
-### Resource Ledger
-![Resource Ledger](screenshots/resource%20ledger.png)
-
-### PDF Export
-![Export PDF](screenshots/export%20pdf.png)
-
-### Audit Report Example
-![Audit Report](screenshots/audit%20report%20example.png)
-
-### Database Schema
-![Database Tables](screenshots/db%20tables%20mysql.png)
-
-### Package Layout
-![Project Package Layout](screenshots/project%20package%20layout.png)
-
----
 
 ## Key Features
 
